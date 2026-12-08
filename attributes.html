@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Attributes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        code {
+            background-color: #eeeeee;
+            padding: 2px 5px;
+        }
+      
+        .notes {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p><a href="index.html">&larr; Back to main page</a></p>
+
+    <h1>HTML Attributes: Revision Notes</h1>
+
+    <p>
+        HTML attributes provide additional information about HTML elements.
+        They are written inside the opening tag and usually consist of
+        an attribute name and a value, like <code>name="value"</code>.
+    </p>
+
+    <hr>
+
+    <!-- 1. ID ATTRIBUTE -->
+    <h2>1. ID Attribute</h2>
+    <p>
+        The <code>id</code> attribute gives a unique identity to an element.
+        It can be used by CSS, JavaScript, or links. Each id must be used
+        only once on a page.
+    </p>
+    <p id="intro">This paragraph has a unique ID named intro.</p>
+    <p><a href="#intro">Click to jump to the paragraph above</a></p>
+
+    <hr>
+
+    <!-- 2. CLASS ATTRIBUTE -->
+    <h2>2. Class Attribute</h2>
+    <p>
+        The <code>class</code> attribute groups multiple elements together.
+        The same class can be used on many elements. Here, CSS makes
+        every element with the class <code>notes</code> green and bold.
+    </p>
+    <p class="notes">This is the first paragraph.</p>
+    <p class="notes">This is the second paragraph.</p>
+
+    <hr>
+
+    <!-- 3. STYLE ATTRIBUTE -->
+    <h2>3. Style Attribute</h2>
+    <p>
+        The <code>style</code> attribute applies CSS directly to one element.
+        It can change the color, size, background, alignment, and more.
+    </p>
+    <p style="color: yellow; background-color: black;">
+        This text is yellow on a black background.
+    </p>
+    <p style="background-color: pink;">
+        This paragraph has a pink background.
+    </p>
+    <p style="font-size: 25px;">
+        This text has a larger font size.
+    </p>
+
+    <hr>
+
+    <!-- 4. TITLE ATTRIBUTE -->
+    <h2>4. Title Attribute</h2>
+    <p>
+        The <code>title</code> attribute gives extra information about an element.
+        It usually appears as a tooltip when you hover the mouse over it.
+    </p>
+    <p title="This is additional information">
+        Hover your mouse over this text.
+    </p>
+
+    <hr>
+
+    <!-- 5. LANG ATTRIBUTE -->
+    <h2>5. Lang Attribute</h2>
+    <p>
+        The <code>lang</code> attribute specifies the language of the content.
+        It helps browsers and screen readers understand the language.
+    </p>
+    <p lang="en">This paragraph is written in English.</p>
+    <p lang="fr">Bonjour, comment allez-vous?</p>
+
+    <hr>
+
+    <!-- 6. HIDDEN ATTRIBUTE -->
+    <h2>6. Hidden Attribute</h2>
+    <p>
+        The <code>hidden</code> attribute hides an element from the page.
+    </p>
+    <p><code>&lt;p hidden&gt;This paragraph is hidden.&lt;/p&gt;</code></p>
+
+    <!-- The paragraph below is really hidden. Open it in your code to see it -->
+    <p hidden>This paragraph is hidden.</p>
+    <p>This paragraph is visible. The hidden one above is not shown.</p>
+
+    <hr>
+
+    <!-- 7. DIR ATTRIBUTE -->
+    <h2>7. Dir Attribute</h2>
+    <p>
+        The <code>dir</code> attribute sets the direction of the text.
+        Languages like Arabic and Urdu are written right to left.
+    </p>
+    <p dir="ltr">LTR means left to right.</p>
+    <p dir="rtl" lang="ar">مرحبا بكم في موقعي</p>
+    <p dir="auto">Auto lets the browser decide the direction.</p>
+
+    <hr>
+
+    <!-- 8. CONTENTEDITABLE ATTRIBUTE -->
+    <h2>8. Contenteditable Attribute</h2>
+    <p>
+        The <code>contenteditable</code> attribute lets the user edit
+        an element directly in the browser. The changes are lost when you refresh.
+    </p>
+    <p contenteditable="true">
+        Click here and edit this text.
+    </p>
+
+    <hr>
+
+    <!-- 9. TABINDEX ATTRIBUTE -->
+    <h2>9. Tabindex Attribute</h2>
+    <p>
+        The <code>tabindex</code> attribute controls keyboard focus.
+        Press the Tab key to move between elements.
+    </p>
+    <p tabindex="0">
+        <code>tabindex="0"</code>: this paragraph can be reached with the Tab key.
+    </p>
+    <p tabindex="-1">
+        <code>tabindex="-1"</code>: this paragraph is skipped by the Tab key,
+        but can still be focused by JavaScript.
+    </p>
+
+    <hr>
+
+    <!-- 10. DRAGGABLE ATTRIBUTE -->
+    <h2>10. Draggable Attribute</h2>
+    <p>
+        The <code>draggable</code> attribute specifies whether an element can be dragged.
+    </p>
+    <p draggable="true">Try dragging this text.</p>
+    <p draggable="false">This text is not draggable.</p>
+
+    <hr>
+
+    <!-- 11. SPELLCHECK ATTRIBUTE -->
+    <h2>11. Spellcheck Attribute</h2>
+    <p>
+        The <code>spellcheck</code> attribute tells the browser whether to
+        check spelling in editable content.
+    </p>
+    <p contenteditable="true" spellcheck="true">
+        Click here and type a wrong word like "helo" to see a red underline.
+    </p>
+
+    <hr>
+
+    <!-- 12. TRANSLATE ATTRIBUTE -->
+    <h2>12. Translate Attribute</h2>
+    <p>
+        The <code>translate</code> attribute tells translation tools
+        whether to translate the content.
+    </p>
+    <p translate="yes">Welcome to my website.</p>
+    <p translate="no">HTML Learning</p>
+
+    <hr>
+
+    <!-- 13. DATA-* ATTRIBUTE -->
+    <h2>13. Data-* Attribute</h2>
+    <p>
+        The <code>data-*</code> attribute stores custom information in an element.
+        It is not shown on the page. JavaScript can read it later.
+    </p>
+    <p data-subject="HTML" data-level="beginner">
+        HTML Revision Notes
+    </p>
+    <p><code>&lt;p data-subject="HTML" data-level="beginner"&gt;</code></p>
+
+    <hr>
+
+    <!-- 14. ACCESSKEY ATTRIBUTE -->
+    <h2>14. Accesskey Attribute</h2>
+    <p>
+        The <code>accesskey</code> attribute gives an element a keyboard shortcut.
+        In Chrome on Windows, press <code>Alt + G</code> for the link below.
+        The shortcut is different in other browsers.
+    </p>
+    <p>
+        <a href="https://www.google.com" accesskey="g">Open Google</a>
+    </p>
+
+    <hr>
+
+    <!-- 15. AUTOFOCUS ATTRIBUTE -->
+    <h2>15. Autofocus Attribute</h2>
+    <p>
+        The <code>autofocus</code> attribute puts the cursor in an element
+        when the page loads. It is shown as code only here, because a live
+        example would make this page jump to the bottom every time it opens.
+    </p>
+    <p><code>&lt;input type="text" autofocus placeholder="Enter your name"&gt;</code></p>
+
+    <hr>
+
+    <h2>Quick Revision</h2>
+    <ul>
+        <li><code>id</code>: unique identity for an element</li>
+        <li><code>class</code>: groups multiple elements</li>
+        <li><code>style</code>: adds inline CSS styling</li>
+        <li><code>title</code>: shows a tooltip with extra information</li>
+        <li><code>lang</code>: specifies the content language</li>
+        <li><code>hidden</code>: hides an element</li>
+        <li><code>dir</code>: sets the text direction</li>
+        <li><code>contenteditable</code>: allows editing content</li>
+        <li><code>tabindex</code>: controls keyboard focus</li>
+        <li><code>draggable</code>: allows dragging an element</li>
+        <li><code>spellcheck</code>: turns spell checking on or off</li>

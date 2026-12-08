@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Learning</title>
+
+  
+</head>
+<body>
+    <header>
+        <h1 class="head" id="top">HTML Learning</h1>
+        <nav aria-label="Table of contents">
+            <ul>
+                <li><a href="#basics">Basics</a></li>
+                <li><a href="#links-media">Links, Media and Lists</a></li>
+                <li><a href="#structure">Grouping and Page Structure</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="basics">
+            <h2>Basics</h2>
+
+            <h3>1. What is HTML?</h3>
+            <p>HTML stands for <strong>HyperText Markup Language</strong>. It describes the structure of a web page.</p>
+
+            <h3>2. What are HTML tags?</h3>
+            <p>Tags are the building blocks of web pages. They structure and format content and are enclosed in angle brackets (&lt; &gt;).</p>
+            <ul>
+                <li><strong>Opening tag:</strong> starts an element, e.g. <code>&lt;p&gt;</code></li>
+                <li><strong>Closing tag:</strong> ends an element, e.g. <code>&lt;/p&gt;</code></li>
+                <li><strong>Void (self-closing) tag:</strong> has no closing tag, e.g. <code>&lt;br&gt;</code> (line break) and <code>&lt;hr&gt;</code> (horizontal line)</li>
+            </ul>
+
+            <h3>3. What are HTML attributes?</h3>
+            <p>Attributes give extra information about an element, such as <code>href</code> on a link or <code>alt</code> on an image.</p>
+            <p><a href="attributes.html" target="_blank" rel="noopener">Learn about HTML attributes</a></p>
+
+            <h3>4. What are HTML elements?</h3>
+            <p>An element is the complete unit: the <strong>opening tag, the content, and the closing tag</strong>.</p>
+            <pre><code>&lt;p&gt;Hello, world!&lt;/p&gt;</code></pre>
+
+            <h3>5. What are HTML comments?</h3>
+            <p>Comments add notes to your code. They are not displayed in the browser.</p>
+            <pre><code>&lt;!-- This is a comment --&gt;</code></pre>
+
+            <h3>6. What are HTML lists?</h3>
+            <p>Lists display items in a structured format. There are three types: <strong>ordered, unordered, and description lists</strong>.</p>
+            <p><a href="lists.html" target="_blank" rel="noopener">Learn about HTML lists</a></p>
+        </section>
+
+        <!-- Links, Media and Lists -->
+        <section id="links-media">
+            <h2>Links, Media and Lists</h2>
+
+            <h3>The anchor tag</h3>
+            <p>The anchor tag (<code>&lt;a&gt;</code>) creates hyperlinks. It lets users move to other pages or resources.</p>
+            <pre><code>&lt;a href="URL"&gt;Link Text&lt;/a&gt;</code></pre>
+            <p>The <code>href</code> attribute is the destination URL. The text between the tags is the clickable link text.</p>
+            <p><a href="https://www.w3schools.com/tags/tag_a.asp">Anchor tag reference</a></p>
+
+            <h3>Opening a link in a new tab</h3>
+            <p>Add the <code>target="_blank"</code> attribute:</p>
+            <pre><code>&lt;a href="URL" target="_blank" rel="noopener"&gt;Link Text&lt;/a&gt;</code></pre>
+            <p><a href="https://www.geeksforgeeks.org/html/html-tags-a-to-z-list/" target="_blank" rel="noopener">HTML tags A to Z</a></p>
+
+            <h3>The # link</h3>
+            <p>A link to <code>#</code> stays on the current page. A link to <code>#id</code> jumps to the element with that id. This is how the table of contents above works.</p>
+            <p><a href="#top">Back to top</a></p>
+
+            <h3>The placeholder attribute</h3>
+            <p><code>placeholder</code> is an attribute that shows a hint about what to type.</p>
+            <pre><code>&lt;input type="text" placeholder="Enter your name"&gt;</code></pre>
+            <p>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </p>
+
+            <h3>Email, phone and other links</h3>
+            <ul>
+                <li><a href="mailto:abc@gmail.com?subject=Hello&amp;body=Hello%2C%20I%20hope%20this%20email%20finds%20you%20well.">Email</a></li>
+                <li><a href="tel:+1234567890">Call</a></li>
+                <li><a href="sms:+1234567890">SMS</a></li>
+                <li><a href="https://wa.me/1234567890" target="_blank" rel="noopener">WhatsApp me</a></li>
+                <li><a href="data.pdf" download>Download data (PDF)</a></li>
+            </ul>
+
+            <h3>Images</h3>
+            <!-- Replace with your own image file or a direct image URL -->
+            <img src="images/html-logo.png" alt="HTML logo" width="300" height="200">
+        </section>
+
+        <section id="structure">
+            <h2>Grouping and Page Structure</h2>
+            <ul>
+                <li><code>&lt;div&gt;</code>: a generic block container</li>
+                <li><code>&lt;span&gt;</code>: a generic inline container</li>
+                <li><code>&lt;header&gt;</code>: introductory content or navigation</li>
+                <li><code>&lt;main&gt;</code>: the main content of the page</li>
+                <li><code>&lt;section&gt;</code>: a themed group of content</li>
+                <li><code>&lt;footer&gt;</code>: closing content such as credits</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made while learning HTML.</p>
+    </footer>
+</body>
+</html>
+
+ 

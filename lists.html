@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists</title>
+
+  
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        code {
+            background-color: #eeeeee;
+            padding: 2px 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p><a href="index.html">&larr; Back to main page</a></p>
+
+    <h1>HTML Lists</h1>
+    <p>HTML lists are used to display items in a structured format.</p>
+    <p>HTML has <b>three</b> main types of lists:</p>
+
+    <ul>
+        <li>Unordered list</li>
+        <li>Ordered list</li>
+        <li>Description list</li>
+    </ul>
+
+    <hr>
+
+    <!-- 1. UNORDERED LIST -->
+    <h2>1. Unordered List (bullet points)</h2>
+    <p>
+        An <b>unordered list</b> displays items without any specific order.
+        By default, items are shown with bullet points.
+        It uses the <code>&lt;ul&gt;</code> tag, and each item goes inside <code>&lt;li&gt;</code>.
+    </p>
+
+    <ul>
+        <li>Apples</li>
+        <li>Bananas</li>
+        <li>Cherries</li>
+    </ul>
+
+    <hr>
+
+    <!-- 2. ORDERED LIST -->
+    <h2>2. Ordered List (numbered items)</h2>
+    <p>
+        An <b>ordered list</b> displays items in a specific order.
+        By default, items are shown with numbers.
+        It uses the <code>&lt;ol&gt;</code> tag.
+    </p>
+
+    <h3>Steps to Make Tea</h3>
+    <ol>
+        <li>Boil water.</li>
+        <li>Add tea leaves.</li>
+        <li>Add milk and sugar.</li>
+        <li>Serve the tea.</li>
+    </ol>
+
+    <hr>
+
+    <!-- 3. DESCRIPTION LIST -->
+    <h2>3. Description List (term and meaning)</h2>
+    <p>
+        A description list shows a term along with its meaning or explanation.
+    </p>
+
+    <ul>
+        <li><code>&lt;dl&gt;</code> (Description List): the outer container for the whole list</li>
+        <li><code>&lt;dt&gt;</code> (Description Term): the name or term being described</li>
+        <li><code>&lt;dd&gt;</code> (Description Details): the meaning of the term above it</li>
+    </ul>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>The language used to build the structure of web pages.</dd>
+
+        <dt>CSS</dt>
+        <dd>The language used to style web pages.</dd>
+    </dl>
+
+    <hr>
+
+    <!-- 4. NESTED LIST -->
+    <h2>4. Nested List</h2>
+
+        <h3>Example : Shopping list (bullets inside bullets)</h3>
+    <ul>
+        <li>Fruits
+            <ul>
+                <li>Apples</li>
+                <li>Bananas</li>
+            </ul>
+        </li>
+        <li>Vegetables
+            <ul>
+                <li>Carrots</li>
+                <li>Spinach</li>
+            </ul>
+        </li>
+        <li>Dairy
+            <ul>
+                <li>Milk</li>
+                <li>Cheese</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>Example : Study plan (numbers with three levels)</h3>
+    <ol>
+        <li>Learn HTML
+            <ol>
+                <li>Tags and elements</li>
+                <li>Attributes</li>
+                <li>Lists
+                    <ul>
+                        <li>Unordered</li>
+                        <li>Ordered</li>
+                        <li>Description</li>
+                    </ul>
+                </li>
+            </ol>
+        </li>
+        <li>Learn CSS</li>
+        <li>Learn JavaScript</li>
+    </ol>
