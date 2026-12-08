@@ -3,7 +3,8 @@
 Revision notes and practice pages I built while learning HTML from scratch.  
 Each page explains a topic in simple words with working examples.
 
-**Live demo:** https://manpreet1120.github.io/html-learning-notes/
+**Live demo:** https://manpreet1120.github.io/html-learning-notes/  
+**Open Forms Page:** https://manpreet1120.github.io/html-learning-notes/forms.html
 
 ## What's inside
 
