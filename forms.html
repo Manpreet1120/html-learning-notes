@@ -50,9 +50,13 @@
                     <input type = "checkbox" name = "hobbies" value = "coding"> Coding
                 </td>
             </tr>
-            <tr>
-                <td>Height</td>
-                <td><input type = "range" name = "height" min = "0" max = "200">
+           <tr>
+                 <td>Percentage</td>
+                <td><input type="range" name="percentage"
+               min="0" max="100" value="50"
+               oninput="percentageValue.value = this.value + '%'">
+
+                <output id="percentageValue">50%</output>
                 </td>
             </tr>
             <tr>
